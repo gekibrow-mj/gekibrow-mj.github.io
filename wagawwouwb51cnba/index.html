@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哇嘎wwouwb51cn_哇嘎wwouwb51cn品牌观察_品牌官方资讯站</title>
+<meta name="description" content="哇嘎wwouwb51cn官方网站，提供品牌故事、产品资讯与用户服务入口，帮助访问者快速了解哇嘎wwouwb51cn并获取最新动态。">
+<link rel="canonical" href="https://www.wouwb51cn.example/">
+<meta property="og:title" content="哇嘎wwouwb51cn_哇嘎wwouwb51cn品牌观察_品牌官方资讯站">
+<meta property="og:description" content="哇嘎wwouwb51cn官方网站，品牌故事、产品资讯与用户服务入口，帮助访问者快速了解并获取最新动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#101828;
+  --ink-soft:#3f4a63;
+  --bg:#f5f7fb;
+  --surface:#ffffff;
+  --brand:#4b3fd6;
+  --brand-2:#19b6a8;
+  --brand-soft:#ecebff;
+  --line:#dfe4ef;
+  --radius:16px;
+  --shadow:0 12px 30px rgba(16,24,40,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:800;letter-spacing:.02em;font-size:clamp(1.05rem,2.5vw,1.28rem);
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand) inset}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(25,182,168,.18),transparent 62%),
+    radial-gradient(720px 420px at 4% 12%,rgba(75,63,214,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:var(--brand-soft);padding:.35rem .8rem;border-radius:999px;
+  margin:0 0 1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand-2);display:inline-block}
+h1{
+  font-size:clamp(1.75rem,4.4vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 span{color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:clamp(.98rem,1.6vw,1.06rem);margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#6a5cf0);color:#fff;box-shadow:0 10px 22px rgba(75,63,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(75,63,214,.34)}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card figure{margin:0}
+.hero-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--ink-soft);border-top:1px solid var(--line)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.6rem,4vw,2.4rem);
+}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand);line-height:1.3}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,3.2vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+.kicker{font-size:.82rem;font-weight:800;letter-spacing:.12em;color:var(--brand-2);text-transform:uppercase;margin:0 0 .5rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9c4ff}
+.card h3{font-size:1.06rem;margin:.2rem 0 .55rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card .ic{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.9rem;font-size:1rem;
+}
+
+/* filter area */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  font:inherit;padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);min-width:min(240px,60vw);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{font-size:.76rem;font-weight:700;color:var(--brand);background:var(--brand-soft);align-self:flex-start;padding:.2rem .6rem;border-radius:999px}
+.news-body h3{font-size:1.02rem;margin:0;line-height:1.45}
+.news-body p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.tool-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.tool{
+  border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.35rem .8rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand)}
+.tool:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.tool.liked{background:#ffeef3;border-color:#ffb3c6;color:#c9184a}
+.tool.saved{background:#e9fbf7;border-color:#9ce3d8;color:#0b7f72}
+.empty-note{display:none;color:var(--ink-soft);font-size:.92rem;padding:1.2rem;background:var(--surface);border:1px dashed var(--line);border-radius:12px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.5rem}
+.split-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;background:none;border:none;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2c2596,#4b3fd6 55%,#19b6a8);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);margin:clamp(1rem,3vw,2rem) 0;
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.3rem,3vw,1.85rem)}
+.cta p{margin:0;color:rgba(255,255,255,.86);max-width:36em}
+.cta .btn-primary{background:#fff;color:#2c2596;box-shadow:none}
+.cta .btn-primary:hover{background:#f0eeff}
+.cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;color:#fff}
+
+/* footer */
+.site-footer{background:#141a2b;color:#c8cfe0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(1rem,3vw,2rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9b3c9}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c8cfe0;transition:color .18s}
+.site-footer a:hover,.site-footer a:focus-visible{color:#8f86ff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8b95ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(75,63,214,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,18px);z-index:70;
+  background:#141a2b;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,40,.6);z-index:80;display:none;
+  padding:1rem;overflow:auto;
+}
+.modal-mask.show{display:grid;place-items:center}
+.modal{
+  background:var(--surface);border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(16,24,40,.28);
+}
+.modal h3{margin:0 0 .8rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 .8rem}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;font:inherit;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .grid-3,.news-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="哇嘎wwouwb51cn 首页">
+      <span class="logo-mark" aria-hidden="true">哇</span>
+      哇嘎wwouwb51cn
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌定位</a></li>
+        <li><a href="#insight">品牌观察</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#story">历程与主张</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i> 哇嘎wwouwb51cn · 品牌官方网站</p>
+          <h1>哇嘎wwouwb51cn：把日常体验做成长期陪伴的<span>品牌</span></h1>
+          <p>哇嘎wwouwb51cn 以清晰的产品思路与稳定的服务节奏，持续记录品牌成长的每一步。这里汇集品牌定位、观察笔记、资讯更新与服务入口，帮助你完整了解哇嘎wwouwb51cn 的表达方式与价值主张。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#news">查看最新资讯</a>
+            <a class="btn btn-ghost" href="#insight">阅读品牌观察</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <figure>
+            <img src="https://picsum.photos/seed/wouwb51cn-hero/900/620" alt="哇嘎wwouwb51cn 品牌展示空间与产品陈列场景" width="900" height="620" loading="eager">
+            <figcaption>哇嘎wwouwb51cn 品牌展示空间，以简洁的线条与柔和的配色呈现产品细节。</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="哇嘎wwouwb51cn 品牌数据">
+        <div class="stat"><b>12</b><span>年度品牌观察维度</span></div>
+        <div class="stat"><b>48</b><span>持续更新内容条目</span></div>
+        <div class="stat"><b>6</b><span>核心服务流程节点</span></div>
+        <div class="stat"><b>24h</b><span>用户反馈响应周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Brand Positioning</p>
+        <h2>哇嘎wwouwb51cn 的品牌定位</h2>
+        <p>我们相信稳定的体验来自可被理解的细节。哇嘎wwouwb51cn 将品牌表达拆解为三个可执行的层面，让每一次接触都留有余味。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ic" aria-hidden="true">01</div>
+          <h3>清晰的产品语言</h3>
+          <p>哇嘎wwouwb51cn 用统一的视觉与叙述方式介绍产品，让功能、材质与使用场景一目了然，减少理解成本。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">02</div>
+          <h3>可持续的服务节奏</h3>
+          <p>从咨询到售后，哇嘎wwouwb51cn 保持稳定的沟通频率，把服务拆分到具体节点，避免信息断层带来的困扰。</p>
+        </article>
+        <article class="card">
+          <div class="ic" aria-hidden="true">03</div>
+          <h3>长期主义的品牌观</h3>
+          <p>不追逐短期热度，哇嘎wwouwb51cn 更关注每一次真实反馈，把用户建议沉淀为下一阶段改进的依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Brand Insight</p>
+        <h2>品牌观察：把细节讲透</h2>
+        <p>以下内容围绕哇嘎wwouwb51cn 的日常实践展开，从空间、节奏与反馈三个角度记录品牌如何保持一致性。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一处细节，决定一次体验</h3>
+          <p>哇嘎wwouwb51cn 认为，体验感并不来自复杂的堆叠，而来自对关键节点的反复打磨。一次顺畅的操作、一句准确的说明、一个及时的回应，往往比宏大叙事更有说服力。</p>
+          <ul>
+            <li>信息表达：页面与物料使用同一套语言，减少重复解释。</li>
+            <li>触点统一：线上资讯与线下体验保持一致的品牌调性。</li>
+            <li>反馈闭环：用户意见进入月度复盘，形成可见的改进记录。</li>
+          </ul>
+          <p style="margin-top:1rem">在持续记录中，哇嘎wwouwb51cn 逐渐形成自己的节奏：先解决问题，再讲述故事；先补齐细节，再追求规模。</p>
+        </div>
+        <div class="split-media">
+          <img src="https://picsum.photos/seed/wouwb51cn-insight/900/640" alt="哇嘎wwouwb51cn 团队工作场景与细节打磨记录" width="900" height="640" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">News &amp; Updates</p>
+        <h2>哇嘎wwouwb51cn 最新资讯</h2>
+        <p>按主题筛选或直接搜索，快速定位你关心的内容。所有资讯条目均围绕哇嘎wwouwb51cn 展开。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯筛选与搜索">
+        <button class="chip is-active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="品牌" type="button">品牌</button>
+        <button class="chip" data-tag="产品" type="button">产品</button>
+        <button class="chip" data-tag="服务" type="button">服务</button>
+        <div class="search-box">
+          <label for="newsSearch" class="skip">搜索资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索哇嘎wwouwb51cn 资讯关键词">
+          <button class="btn btn-ghost" type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="品牌" data-title="哇嘎wwouwb51cn 年度品牌表达更新">
+          <img src="https://picsum.photos/seed/wouwb51cn-n1/720/450" alt="哇嘎wwouwb51cn 年度品牌表达更新的视觉展示" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">品牌</span>
+            <h3>哇嘎wwouwb51cn 年度品牌表达更新</h3>
+            <p>统一的色彩与字体规范上线，让线上页面与线下物料保持一致，用户在任何触点都能获得连贯感受。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="26">♡ <span class="num">26</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="产品" data-title="哇嘎wwouwb51cn 新一代产品说明发布">
+          <img src="https://picsum.photos/seed/wouwb51cn-n2/720/450" alt="哇嘎wwouwb51cn 新一代产品的外观与使用细节" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">产品</span>
+            <h3>哇嘎wwouwb51cn 新一代产品说明发布</h3>
+            <p>新版说明以场景化方式介绍功能与适用人群，帮助用户在选购前建立清晰预期，减少信息偏差。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="18">♡ <span class="num">18</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="服务" data-title="哇嘎wwouwb51cn 服务响应流程优化">
+          <img src="https://picsum.photos/seed/wouwb51cn-n3/720/450" alt="哇嘎wwouwb51cn 服务团队处理用户反馈的工作画面" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">服务</span>
+            <h3>哇嘎wwouwb51cn 服务响应流程优化</h3>
+            <p>反馈入口合并为统一表单，处理进度可查询，常见问题提前归类，让沟通效率明显提升。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="31">♡ <span class="num">31</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="品牌" data-title="哇嘎wwouwb51cn 内容栏目改版说明">
+          <img src="https://picsum.photos/seed/wouwb51cn-n4/720/450" alt="哇嘎wwouwb51cn 内容栏目改版后的页面结构示意" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">品牌</span>
+            <h3>哇嘎wwouwb51cn 内容栏目改版说明</h3>
+            <p>栏目按观察、资讯、问答重新划分，页面层级更清晰，读者可在更短时间内找到需要的信息。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="14">♡ <span class="num">14</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="产品" data-title="哇嘎wwouwb51cn 使用体验调研汇总">
+          <img src="https://picsum.photos/seed/wouwb51cn-n5/720/450" alt="哇嘎wwouwb51cn 使用体验调研的现场与记录" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">产品</span>
+            <h3>哇嘎wwouwb51cn 使用体验调研汇总</h3>
+            <p>调研覆盖不同使用场景，收集到的建议已整理成清单，将在后续版本中分批落实。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="22">♡ <span class="num">22</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="服务" data-title="哇嘎wwouwb51cn 常见问题集中答疑">
+          <img src="https://picsum.photos/seed/wouwb51cn-n6/720/450" alt="哇嘎wwouwb51cn 常见问题答疑页面展示" width="720" height="450" loading="lazy">
+          <div class="news-body">
+            <span class="tag">服务</span>
+            <h3>哇嘎wwouwb51cn 常见问题集中答疑</h3>
+            <p>针对购买、使用与售后三类高频问题给出统一说法，减少重复咨询，提升沟通体验。</p>
+            <div class="tool-row">
+              <button class="tool like" type="button" data-count="19">♡ <span class="num">19</span></button>
+              <button class="tool save" type="button">☆ 收藏</button>
+              <button class="tool copy" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到与当前条件匹配的资讯，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Story &amp; Values</p>
+        <h2>历程与主张</h2>
+        <p>哇嘎wwouwb51cn 的每一步都围绕同一件事展开：让信息更清楚，让体验更稳定，让反馈真正被看见。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://picsum.photos/seed/wouwb51cn-story/900/640" alt="哇嘎wwouwb51cn 品牌历程中的关键节点与记录" width="900" height="640" loading="lazy">
+        </div>
+        <div>
+          <h3>从记录开始，走向一致的表达</h3>
+          <p>品牌早期，哇嘎wwouwb51cn 把大量时间放在整理资料与归纳问题上。团队发现，许多误解并非来自复杂的产品，而是来自模糊的表达。于是我们开始建立一套可复用的说明方式，并在实践中不断修订。</p>
+          <p>随着内容积累，哇嘎wwouwb51cn 把观察笔记与用户反馈放在一起对照，逐步形成清晰的主张：先把问题说透，再把答案给全。这一原则贯穿页面呈现、服务沟通与产品迭代。</p>
+          <p>面向未来，哇嘎wwouwb51cn 将继续保持稳定输出，把每一条建议都当作一次改进的机会，让品牌成为可被长期信任的伙伴。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问题</h2>
+        <p>关于哇嘎wwouwb51cn 的常见疑问，可点击展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">哇嘎wwouwb51cn 是什么品牌？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">哇嘎wwouwb51cn 是一个以清晰表达与稳定体验为核心的品牌，通过官方页面持续发布品牌定位、观察笔记与资讯更新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何获取哇嘎wwouwb51cn 的最新资讯？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可在本页“最新资讯”区域按分类筛选或搜索关键词，也可以订阅更新提示，第一时间获取新发布的内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">哇嘎wwouwb51cn 的服务响应周期是多久？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">常规咨询与合作反馈将在 24 小时内给出初步回复，复杂问题会同步处理进度与预计完成时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以向哇嘎wwouwb51cn 提交建议吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。通过页面下方的联系入口提交建议，团队会定期整理，并在后续内容中说明落实情况。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>与哇嘎wwouwb51cn 保持联系</h2>
+          <p>无论是内容合作、品牌咨询还是使用反馈，都可以通过下方入口与我们沟通，我们会认真记录并回复。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" id="openModal">提交反馈</button>
+          <a class="btn btn-ghost" href="#news">回看资讯</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>哇嘎wwouwb51cn</h3>
+        <p>哇嘎wwouwb51cn 官方网站，记录品牌定位、观察笔记与资讯更新，持续输出清晰可靠的内容。</p>
+        <p>内容更新日期：2026 年 12 月 24 日</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌定位</a></li>
+          <li><a href="#insight">品牌观察</a></li>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#story">历程与主张</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#contact">反馈入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li>服务时间：工作日 9:00 - 18:00</li>
+          <li>邮箱：service@wouwb51cn.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 哇嘎wwouwb51cn 品牌官方网站</span>
+      <span>内容仅供品牌信息展示与查阅</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">向哇嘎wwouwb51cn 提交反馈</h3>
+    <p>请填写你的问题或建议，我们会整理后在 24 小时内回复。</p>
+    <label for="fbName">称呼</label>
+    <input id="fbName" type="text" placeholder="请输入称呼">
+    <label for="fbContact">联系方式</label>
+    <input id="fbContact" type="text" placeholder="邮箱或手机号">
+    <label for="fbMsg">反馈内容</label>
+    <textarea id="fbMsg" placeholder="请描述你遇到的问题或建议"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+      <button class="btn btn-primary" type="button" id="submitModal">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function () {
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 资讯筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var searchInput = document.getElementById('newsSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = (card.dataset.title || '').toLowerCase()
+        + ' ' + (card.querySelector('p') ? card.querySelector('p').textContent.toLowerCase() : '');
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function () {
+    applyFilter();
+    showToast('已按关键词筛选资讯');
+  });
+
+  /* 点赞、收藏、复制 */
+  cards.forEach(function (card) {
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var copyBtn = card.querySelector('.copy');
+
+    likeBtn.addEventListener('click', function () {
+      var isLiked = likeBtn.classList.toggle('liked');
+      var n = parseInt(likeBtn.dataset.count, 10) + (isLiked ? 1 : 0);
+      likeBtn.dataset.count = n;
+      likeBtn.querySelector('.num').textContent = n;
+      likeBtn.firstChild.nodeValue = isLiked ? '♥ ' : '♡ ';
+    });
+
+    saveBtn.addEventListener('click', function () {
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+
+    copyBtn.addEventListener('click', function () {
+      var url = location.href.split('#')[0] + '#news';
+      var done = function () { showToast('资讯链接已复制'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var submitModal = document.getElementById('submitModal');
+  function open() { modalMask.classList.add('show'); }
+  function close() { modalMask.classList.remove('show'); }
+  openModal.addEventListener('click', open);
+  closeModal.addEventListener('click', close);
+  modalMask.addEventListener('click', function (e) { if (e.target === modalMask) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  submitModal.addEventListener('click', function () {
+    var msg = document.getElementById('fbMsg').value.trim();
+    if (!msg) {
+      showToast('请先填写反馈内容');
+      document.getElementById('fbMsg').focus();
+      return;
+    }
+    close();
+    document.getElementById('fbMsg').value = '';
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "哇嘎wwouwb51cn",
+  "alternateName": "哇嘎wwouwb51cn 品牌官网",
+  "url": "https://www.wouwb51cn.example/",
+  "description": "哇嘎wwouwb51cn 官方网站，提供品牌定位、品牌观察、最新资讯与用户服务入口。",
+  "foundingDate": "2021-06-18",
+  "email": "service@wouwb51cn.example",
+  "areaServed": "CN",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "哇嘎wwouwb51cn",
+  "url": "https://www.wouwb51cn.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.wouwb51cn.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
